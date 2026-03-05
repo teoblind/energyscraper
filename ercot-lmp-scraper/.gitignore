@@ -1,0 +1,16 @@
+# Large data files
+data/raw/
+data/processed/
+data/ercot_lmp.db
+data/download.log
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Outputs (regenerable)
+outputs/*.png
+outputs/*.csv
+outputs/*.xlsx
